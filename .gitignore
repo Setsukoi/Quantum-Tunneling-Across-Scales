@@ -1,0 +1,9 @@
+*
+!.gitignore
+!main.pdf
+!figs/
+!figs/**
+!simulation/
+!simulation/**
+figs/.DS_Store
+simulation/.venv/
